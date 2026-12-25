@@ -1,5 +1,5 @@
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/1apx63bnnx9th.css","style"]
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/1c_p5ousmbhwu.css","style"]
+:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/1yi7qdff14i7h.css","style"]
+:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/2icu484bvdv8s.css","style"]
 :HL["/demo-estudio-obra-a-la-luz/_next/static/media/38a15c9a0b6aa5e1.p.2l41_ldkjomdb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/demo-estudio-obra-a-la-luz/_next/static/media/9d473eb2c81ea1b1-s.p.33u8lzvd44aqk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/demo-estudio-obra-a-la-luz/cliente/logo-96.webp","image",{"imageSrcSet":"/demo-estudio-obra-a-la-luz/cliente/logo-96.webp 1x, /demo-estudio-obra-a-la-luz/cliente/logo-192.webp 2x"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"piscina-y-terraza","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
-0:{"b":"jtxdQwd3UZyvUr4xJ8poD","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"9tgORArbb1UStL9PrLdbD","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
