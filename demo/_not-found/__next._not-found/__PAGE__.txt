@@ -1,27 +1,26 @@
 1:"$Sreact.fragment"
-2:"/demo-estudio-obra-a-la-luz/_next/static/chunks/33sq6uhtjz9zr.js"
+2:"/demo-estudio-obra-a-la-luz/_next/static/chunks/1v30z5ik6sf92.js"
 3:I[12572,["$2"],"default"]
 4:I[40977,["$2"],"default"]
-5:I[48302,["$2"],"VistaDelMensaje"]
-c:I[47879,["$2"],"OutletBoundary"]
-d:"$Sreact.suspense"
-10:"ViewportBoundary"
-11:I[47879,["$2"],"$10"]
-12:"MetadataBoundary"
-13:I[47879,["$2"],"$12"]
-14:I[49911,["$2"],"IconMark"]
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/3tptqe-ud11yc.css","style"]
-7:X
-a:X
-a:C
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"no-encontrada","children":[["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"Puede que el enlace sea antiguo."}],["$","a",null,{"href":"/demo-estudio-obra-a-la-luz/","children":"Ir al inicio"}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
-8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-estudio-obra-a-la-luz/_next/static/chunks/3tptqe-ud11yc.css","precedence":"next"}],["$","script","script-0",{"src":"/demo-estudio-obra-a-la-luz/_next/static/chunks/33sq6uhtjz9zr.js","async":true}]],["$","html",null,{"lang":"es-PE","children":[["$","head",null,{"children":["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }"}]}],["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"no-encontrada","children":[["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"Puede que el enlace sea antiguo."}],["$","a",null,{"href":"/demo-estudio-obra-a-la-luz/","children":"Ir al inicio"}]]}],[]]}],["$","$L5",null,{}],["$","script",null,{"type":"speculationrules","dangerouslySetInnerHTML":{"__html":"{\"prefetch\":[{\"where\":{\"href_matches\":\"/demo-estudio-obra-a-la-luz/proyectos/*\"},\"eagerness\":\"moderate\"}]}"}}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Umbral Doce, demostración de web de arquitectura"}],["$","meta","1",{"name":"description","content":"Demostración de una web para un estudio de arquitectura. El estudio, sus proyectos y sus contactos son inventados."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"data:,"}],["$","$L14","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$7"}},"u":"$@16","b":"uy5pmxQjw0DayetF4b5cC"}
-e:null
-7:300
-16:true
-7:C
-9:"$undefined"
-6:"$undefined"
-15:"$undefined"
-f:"$undefined"
+b:I[47879,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[47879,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[47879,["$2"],"$11"]
+13:I[49911,["$2"],"IconMark"]
+:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/09f5im1z7oqhi.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"no-encontrada","children":[["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"Puede que el enlace sea antiguo."}],["$","a",null,{"href":"/demo-estudio-obra-a-la-luz/","children":"Ir al inicio"}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-estudio-obra-a-la-luz/_next/static/chunks/09f5im1z7oqhi.css","precedence":"next"}],["$","script","script-0",{"src":"/demo-estudio-obra-a-la-luz/_next/static/chunks/1v30z5ik6sf92.js","async":true}]],["$","html",null,{"lang":"es-PE","children":[["$","head",null,{"children":["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }"}]}],["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"no-encontrada","children":[["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"Puede que el enlace sea antiguo."}],["$","a",null,{"href":"/demo-estudio-obra-a-la-luz/","children":"Ir al inicio"}]]}],[]]}],["$","script",null,{"type":"speculationrules","dangerouslySetInnerHTML":{"__html":"{\"prefetch\":[{\"where\":{\"href_matches\":\"/demo-estudio-obra-a-la-luz/proyectos/*\"},\"eagerness\":\"moderate\"}]}"}}]]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vernie Architect, arquitectura y construcción en Lima"}],["$","meta","1",{"name":"description","content":"Estudio de arquitectura en Ñaña, Lima. Diseña el proyecto, construye la obra y la supervisa."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"data:,"}],["$","$L13","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$6"}},"u":"$@15","b":"nlqyxefxpuuEIJrswYIZK"}
+d:null
+6:300
+15:true
+6:C
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"

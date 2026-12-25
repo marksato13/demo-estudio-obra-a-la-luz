@@ -1,9 +1,0 @@
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/3tptqe-ud11yc.css","style"]
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/1c_p5ousmbhwu.css","style"]
-:HL["/demo-estudio-obra-a-la-luz/_next/static/media/38a15c9a0b6aa5e1.p.2l41_ldkjomdb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/demo-estudio-obra-a-la-luz/_next/static/media/9d473eb2c81ea1b1-s.p.33u8lzvd44aqk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-4:[["children",{"s":"__PAGE__","h":160}]]
-3:[["children",{"s":{"n":"slug","t":"d","k":"biblioteca-tres-cajas","s":[]},"h":131168,"c":"$Q4"}]]
-2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
-1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
-0:{"b":"uy5pmxQjw0DayetF4b5cC","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
