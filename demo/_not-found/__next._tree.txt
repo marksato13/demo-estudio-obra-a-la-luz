@@ -1,4 +1,4 @@
-:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/09f5im1z7oqhi.css","style"]
+:HL["/demo-estudio-obra-a-la-luz/_next/static/chunks/1apx63bnnx9th.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"nlqyxefxpuuEIJrswYIZK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jtxdQwd3UZyvUr4xJ8poD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
